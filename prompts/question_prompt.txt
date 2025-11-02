@@ -1,0 +1,6 @@
+Create an English sentence using the word "{{word}}" but replace the word with a blank (___).
+Also provide the Swedish translation of the missing word.
+
+Format your response exactly like this:
+SENTENCE: [Your English sentence with ___ where the word should be]
+SWEDISH: [Swedish translation of the missing word]

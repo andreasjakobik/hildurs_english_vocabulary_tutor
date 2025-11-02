@@ -1,0 +1,13 @@
+The student was asked this question:
+"{{question_text}}"
+The correct answer should be: "{{correct_answer}}".
+She answered: "{{student_answer}}".
+
+Please evaluate her answer and respond in a friendly and encouraging way.
+
+IMPORTANT: Start your response with exactly one of these words:
+- CORRECT: if the answer is exactly right
+- ALMOST: if the answer is almost spelled correctly, is a synonym, or very close
+- INCORRECT: if the answer is wrong
+
+After the evaluation word, provide friendly feedback. If correct, praise briefly and add a short English example sentence using the word. If almost correct, point this out encouragingly. If incorrect, gently correct and explain in simple words.
